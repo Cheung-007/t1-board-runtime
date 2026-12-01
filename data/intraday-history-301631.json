@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T01:48:30+00:00",
+  "asOf": "2026-12-01T01:55:15+00:00",
   "dataStatus": "live",
   "data": {
     "source": "current-strategy-intraday-snapshots",
@@ -451,6 +451,231 @@
           "retailBuyBlocked": false,
           "retailExecutionStatus": "需实时卖盘确认",
           "formalRank": 42,
+          "candidateTier": "qualified",
+          "recommendationLabel": "C｜成交额偏低"
+        }
+      },
+      {
+        "code": "301631",
+        "tradingDate": "2026-12-01",
+        "capturedAt": "2026-12-01T01:55:42.895960",
+        "sourceTime": "2026-12-01T01:55:15",
+        "price": 48.98,
+        "amount": 151180000.0,
+        "vwap": 50.5017,
+        "rawScore": 44.0,
+        "rawBand": "C",
+        "signal": "C",
+        "executionState": "当前不执行",
+        "theme": "人形机器人",
+        "themeRank": 31,
+        "themeHeat": 60.4,
+        "payload": {
+          "code": "301631",
+          "name": "壹连科技",
+          "exchange": "SZSE",
+          "securityType": "stock",
+          "signal": "C",
+          "scoreBand": "C",
+          "rawScore": 44.0,
+          "rawBand": "C",
+          "bLevel": null,
+          "totalScore": 44.0,
+          "marketScore": 12.24,
+          "themeScore": 13.0,
+          "themeScoreDetails": {
+            "topBoard": 3.0,
+            "stage": 10.0,
+            "leader": 0.0
+          },
+          "capitalScore": 21.0,
+          "theme": "人形机器人",
+          "themeRank": 31,
+          "themeHeat": 60.4,
+          "vwap": 50.5017,
+          "intradayVwap": 50.5017,
+          "vwapStatus": "持续低于VWAP",
+          "vwapSource": "腾讯分钟线",
+          "vwapSourceTime": "2026-12-01T09:55:00+08:00",
+          "vwapCumulativeVolume": 2996300.0,
+          "vwapCumulativeAmount": 151318345.48,
+          "vwapAboveStreak": 0,
+          "quoteTime": "2026-12-01T01:55:15+00:00",
+          "volumeRatio": 14.36,
+          "weekChangePct": 9.45,
+          "dailyBars": [
+            [
+              "2026-11-23",
+              "41.250",
+              "44.440",
+              "44.700",
+              "40.990",
+              "24972.000"
+            ],
+            [
+              "2026-11-24",
+              "46.720",
+              "44.750",
+              "46.820",
+              "44.500",
+              "21001.000"
+            ],
+            [
+              "2026-11-25",
+              "44.000",
+              "41.250",
+              "44.850",
+              "41.140",
+              "16142.000"
+            ],
+            [
+              "2026-11-26",
+              "41.790",
+              "40.300",
+              "42.140",
+              "39.800",
+              "15678.000"
+            ],
+            [
+              "2026-11-27",
+              "40.550",
+              "44.890",
+              "44.950",
+              "40.310",
+              "23227.000"
+            ],
+            [
+              "2026-11-30",
+              "45.180",
+              "46.920",
+              "47.230",
+              "44.160",
+              "24009.000"
+            ]
+          ],
+          "dailySource": "腾讯不复权日线",
+          "dailyFetchStatus": "ok",
+          "vwapSampleCount": 10,
+          "vwapBelowCount": 9,
+          "price": 48.98,
+          "changePct": 4.39,
+          "amount": 151180000.0,
+          "turnoverRate": 6.81,
+          "floatMarketCap": 2153000000.0,
+          "netInflow": 15716099.999999998,
+          "netInflowRatio": 0.1039562111,
+          "flow5d": 85541900.0,
+          "technical": [
+            "趋势向上",
+            "突破/动量",
+            "量能放大",
+            "资金与价格同向"
+          ],
+          "technicalScore": 10.0,
+          "entryWindow": "C｜成交额偏低",
+          "suggestedPosition": 0,
+          "shadowMinLotCost": 4908.22,
+          "shadowAffordable": true,
+          "invalidation": "高开过度、跌破盘中均价、所属热点明显退潮时取消",
+          "nextDayDiscipline": "亏损6%止损；冲高3%分批止盈；未走强14:50退出",
+          "riskTags": [
+            "成交额偏低"
+          ],
+          "liquidityTags": [
+            "成交额偏低"
+          ],
+          "executionState": "当前不执行",
+          "executionReason": "成交额偏低",
+          "actionLocked": true,
+          "lockReasons": [
+            "盘后候选需在当前交易时段重新确认"
+          ],
+          "selectionReason": "人形机器人位居热点第31；资金、涨跌幅和技术快照已完成核对",
+          "sourceTrace": [
+            "腾讯财经行情",
+            "同花顺概念资金",
+            "腾讯zljlr大单资金强度",
+            "上交所/深交所上市清单"
+          ],
+          "noviceFit": false,
+          "entryEvidence": {
+            "version": "entry-evidence-v4",
+            "score": 65,
+            "scoreMeaning": "证据与买点质量，非胜率",
+            "vwapGapPct": -3.0132,
+            "liquidityAmountThreshold": 50000000,
+            "trendMode": "established",
+            "flowToAmountRatio": 0.103956,
+            "daily": {
+              "status": "complete",
+              "throughDate": "2026-11-30",
+              "sampleCount": 6,
+              "dates": [
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30"
+              ],
+              "closes": [
+                44.44,
+                44.75,
+                41.25,
+                40.3,
+                44.89,
+                46.92
+              ],
+              "previousClose": 46.92,
+              "priorFiveDayChangePct": 5.5806,
+              "upDays": 3,
+              "aboveMA5": true,
+              "priorMA5": 43.622,
+              "currentVsMA5Pct": 12.2828,
+              "source": "腾讯不复权日线"
+            },
+            "risks": [],
+            "sChecks": {
+              "rawStrength": false,
+              "entryQuality": false,
+              "dailyHistory": true,
+              "trend": true,
+              "moderateGain": true,
+              "nearVwap": false,
+              "flow": true,
+              "liquidity": true,
+              "minuteEvidence": false,
+              "themeLeadership": false
+            },
+            "sEligible": false,
+            "aChecks": {
+              "rawStrength": false,
+              "entryQuality": false,
+              "dailyHistory": true,
+              "trend": true,
+              "controlledGain": true,
+              "nearVwap": false,
+              "flow": true,
+              "liquidity": true,
+              "technical": true,
+              "minuteEvidence": false,
+              "topTheme": false
+            },
+            "aEligible": false,
+            "components": {
+              "entry": 0,
+              "capital": 25,
+              "trend": 30,
+              "theme": 5,
+              "liquidity": 5
+            }
+          },
+          "strategyVersion": "entry-evidence-v4",
+          "personalizedReason": "题材#31 人形机器人；热度60.4；今日+4.39%；成交额1.5亿；换手6.8%；趋势向上、突破/动量；持续低于VWAP；距VWAP -3.01%；此前5日+5.58%，5日中3日上涨",
+          "personalizedAdvice": "当前不执行：信号不足。 成交额偏低，不代表方向判断失效。",
+          "retailBuyBlocked": false,
+          "retailExecutionStatus": "需实时卖盘确认",
+          "formalRank": 39,
           "candidateTier": "qualified",
           "recommendationLabel": "C｜成交额偏低"
         }
