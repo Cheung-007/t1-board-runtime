@@ -1,29 +1,29 @@
 {
-  "asOf": "2026-12-02T06:34:12+00:00",
+  "asOf": "2026-12-02T06:40:21+00:00",
   "dataStatus": "live",
-  "freshness": 92,
-  "nextRefreshDueAt": "2026-12-02T06:35:00+00:00",
+  "freshness": 70,
+  "nextRefreshDueAt": "2026-12-02T06:45:00+00:00",
   "completeness": 1.0,
   "sourceTrace": [
     {
       "field": "quote",
       "provider": "AKShare 1.18.94",
-      "sourceTime": "2026-12-02T14:34:12+08:00",
-      "fetchedAt": "2026-12-02T06:34:15.921187+00:00",
+      "sourceTime": "2026-12-02T14:40:21+08:00",
+      "fetchedAt": "2026-12-02T06:40:24.795484+00:00",
       "freshness": 3,
       "completeness": 1.0,
-      "checksum": "a3a1b1d57a471abb43d707bc83a7d4295214488a4b654987740d1af9e0fb3324",
+      "checksum": "d39895ac3abb047d0eb3f9feba31cff177d7c7f94bf9fc2aadc4dd28dea59a99",
       "error": null,
       "semantics": "腾讯财经公开全市场行情；成交额单位统一为元，流通市值单位统一为元，不作为题材或资金口径"
     },
     {
       "field": "theme",
       "provider": "AKShare 1.18.94",
-      "sourceTime": "2026-12-02T06:34:36.573284+00:00",
-      "fetchedAt": "2026-12-02T06:34:36.573284+00:00",
+      "sourceTime": "2026-12-02T06:40:44.890804+00:00",
+      "fetchedAt": "2026-12-02T06:40:44.890804+00:00",
       "freshness": 0,
       "completeness": 1.0,
-      "checksum": "5c2b6e762dab2d9922a02a8f9102adde6224254fe5a09d3b8b8df2ae960487f9",
+      "checksum": "25c3141d5279e57cd6b6f0979aa83b356051997b495f73f37b468d8de1e49578",
       "error": null,
       "semantics": "同花顺公开概念成分页；涨幅、成分数量和领涨股来自页面成分行情聚合，未虚构资金净流入"
     },
@@ -31,21 +31,21 @@
       "field": "listing",
       "provider": "AKShare 1.18.94",
       "sourceTime": "2026-12-02T06:35:00.827846+00:00",
-      "fetchedAt": "2026-12-02T06:35:00.827846+00:00",
-      "freshness": 0,
-      "completeness": 0.44401913875598087,
+      "fetchedAt": "2026-12-02T06:40:50.652132+00:00",
+      "freshness": 349,
+      "completeness": 1.0,
       "checksum": "1233478d13e13b2230cceb4ee3381786c24e12a2a86f83b5d237c9f187c262b4",
-      "error": null,
-      "semantics": "上交所与深交所公开A股清单，用于交易所和上市天数校验"
+      "error": "交易所实时清单暂不可用，使用七日内官方清单缓存: ConnectionError",
+      "semantics": "上交所与深交所官方A股清单缓存；仅用于交易所和上市天数校验，不参与实时行情评分"
     },
     {
       "field": "capital",
       "provider": "AKShare 1.18.94",
-      "sourceTime": "2026-12-02T06:35:01.046570+00:00",
-      "fetchedAt": "2026-12-02T06:35:01.046570+00:00",
+      "sourceTime": "2026-12-02T06:40:50.878678+00:00",
+      "fetchedAt": "2026-12-02T06:40:50.878678+00:00",
       "freshness": 0,
       "completeness": 1.0,
-      "checksum": "5a0a632002b9b15366d140cccb4a064204f758f77ab4185cb671f113e3273c0c",
+      "checksum": "e8ebd072ef1b4659648f1eb3ba16cdf421fdd03479e0c561f422834d20472769",
       "error": null,
       "semantics": "腾讯财经公开原始字段 zljlr（单位万元，转为元）与 zllc_d5（单位万元，转为元）；展示为腾讯大单资金强度，不代表主力净流入"
     }
@@ -54,7 +54,7 @@
   "actionLocked": true,
   "data": {
     "status": "策略验证中",
-    "effectiveSignals": 16635,
+    "effectiveSignals": 16643,
     "tradingDays": 52,
     "minimumForConclusion": 100,
     "incumbent": "v1.3.3",
